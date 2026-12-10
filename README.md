@@ -14,7 +14,7 @@ Fast, zero-dependency CLI tool to audit environment variables and detect drift a
 Clone repository and run directly:
 
 ```bash
-git clone https://github.com/your-username/envdrift.git
+git clone https://github.com/Jarotttttt/envdrift.git
 cd envdrift
 ```
 
@@ -55,3 +55,7 @@ Run unit tests:
 ```bash
 python -m unittest discover -s . -p "test_*.py"
 ```
+
+## License
+
+Released under the [MIT License](LICENSE).
